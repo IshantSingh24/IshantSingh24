@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hello there! I'm Ishant Singh. <br>✨Welcome to my profile! 🚀</h1>
+<h1 align="center"> Hello there! I'm Ishant Singh. <br>Welcome to my profile! \</h1>
 
 ---
 
